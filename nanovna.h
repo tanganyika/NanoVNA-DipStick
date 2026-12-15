@@ -1039,6 +1039,9 @@ typedef struct {
 // DT-2.0: the PORT 2 screens (Loss / Gain, Filter Check, Choke Check) and the THRU step they
 // need. H4 only, for the same reason.
 #define DT_S21
+// DT-2.0: the Smith and R + jX charts mark where X crosses zero and print the resonance
+// under the chart (#76). H4 only, for the same reason.
+#define DT_RES_MARK
 #endif
 #ifdef DT_CUSTOM_RANGE
 // The custom range is one more row of dt_bands[], after the presets. dt_band_lo/hi give its
