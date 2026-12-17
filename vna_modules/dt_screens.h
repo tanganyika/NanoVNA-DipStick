@@ -14,6 +14,7 @@
 #ifndef DT_S21
 #define DT_S21                // the PORT 2 screens (Loss / Gain, Filter Check, Choke Check) and the THRU step
 #endif
+#define DT_CHOKE_JIG          // Choke Check takes the jig out (JIG: the leads joined, then apart)
 #endif
 
 typedef struct {
